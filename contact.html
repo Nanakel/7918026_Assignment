@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css" />
+    <title>contact</title>
+</head>
+<body>
+    <header id="header">
+    <nav>
+      <ul class="nav-links">
+        <li id="box"><a href="index.html">Home</a></li>
+        <li id="box"><a href="about.html">About</a></li>
+        <li id="box"><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false">☾ Dark</button>
+    </nav>
+    </header>
+    number: 024 123 4567
+    email knasagh@gmail.com
+    <script>
+      const themeToggle = document.getElementById("theme-toggle");
+
+      themeToggle.addEventListener("click", () => {
+        const isDarkMode = document.body.classList.toggle("dark-mode");
+        themeToggle.setAttribute("aria-pressed", String(isDarkMode));
+        themeToggle.textContent = isDarkMode ? "☀ Light" : "☾ Dark";
+      });
+    </script>
+</body>
+</html>
