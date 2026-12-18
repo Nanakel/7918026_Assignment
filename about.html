@@ -15,5 +15,28 @@
       <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false">☾ Dark</button>
     </nav>
     </header>
+    <section class="about">
+       <p1> NAME: KELVIN ASIEDU ACHEAMPONG SARKODIE</p1>
+        <br>
+        <p1> INDEX NUMBER: 7918026</p1>
+        <br>
+        <p1> REFERENCE NUMBER: 23419301</p1>
+        <br>
+        <p1> COURSE: BSC. BIOMEDICAL ENGINEERING</p1>
+        <br>
+        <p1> DEPARTMENT: BIOMEDICAL ENGINEERING</p1>
+
+
+
+    </section>
+     <script>
+      const themeToggle = document.getElementById("theme-toggle");
+
+      themeToggle.addEventListener("click", () => {
+        const isDarkMode = document.body.classList.toggle("dark-mode");
+        themeToggle.setAttribute("aria-pressed", String(isDarkMode));
+        themeToggle.textContent = isDarkMode ? "☀ Light" : "☾ Dark";
+      });
+    </script>
 </body>
 </html>

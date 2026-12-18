@@ -173,3 +173,22 @@ footer{
     bottom: 0;
     width: 100%;
 }
+.about{
+    background-color: rgba(245, 246, 246, 0.9);
+    position: center;
+     border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-top:60px;
+    margin-left:35%;
+    width: 500px;
+    height: 500px;
+    position:center;
+}
+p1{
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    
+
+}
