@@ -5,6 +5,15 @@
     list-style: none;
     
 }
+button{
+    background-color: rgb(7, 7, 50);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    
+}
 
 .nav-links li a{
     color: white;
@@ -26,7 +35,7 @@
     top: 0;
     border-bottom: 1px solid white;
     z-index: 500;
-    background-color: rgb(94, 135, 140);
+    background-color: rgb(213, 227, 255);
 }
 
 #box{
@@ -37,34 +46,78 @@
 }
 
 body{
-background-color: rgb(7, 7, 50);
+background-image: url("light.webp");
 background-size: cover;
 background-position: center;
 background-repeat: no-repeat;
 background-attachment: fixed;
 margin: 0;
+font-family:  sans-serif, Georgia, 'Times New Roman', Times, serif;
+color: #111827;
 }
 
-table{color: white;
+table{
+    color: #111827;
     border-collapse: collapse;
     width: 100%;
+    background-color: rgba(255, 255, 255, 0.92);
 }
 
-main{color: white;
-    
+th, td{
+    border: 1px solid #4b5563;
+    padding: 8px;
+    text-align: left;
+}
+
+main{
+    width: min(900px, calc(100% - 40px));
+    margin: 24px auto;
+    padding: 24px;
+    color: #111827;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
 }
 
 #characters{
-    color: white;
+    color: #111827;
+    background-color: rgba(255, 255, 255, 0.9);
     text-decoration: none;
-    border:solid 1px white;
+    border: solid 1px #4b5563;
     border-radius: 5px;
-}
-h1{
-    text-align: center;
-    color: white;
+    display: inline-block;
+    margin: 8px 0;
+    padding: 6px 10px;
 }
 
-.form{
+#characters:hover{
+background-color: #111827;
+color: white;
+}
+
+h1{
+    text-align: center;
+    color: black;
+}
+
+fieldset{
+    border: 1px solid white;
+    border-radius: 5px;
+    width: 400px;
+    padding: 10px;
+    margin-bottom: 20px;
     
+}
+.opts{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.star{
+    width: 300px;
+    height: 300px;
+    border-radius: 5px;
+ display:flex;
+   
 }
