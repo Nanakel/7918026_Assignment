@@ -174,21 +174,65 @@ footer{
     width: 100%;
 }
 .about{
-    background-color: rgba(245, 246, 246, 0.9);
-    position: center;
-     border-radius: 5px;
-    padding: 10px;
-    margin-bottom: 20px;
-    margin-top:60px;
-    margin-left:35%;
-    width: 500px;
-    height: 500px;
-    position:center;
+    box-sizing: border-box;
+    width: min(560px, calc(100% - 32px));
+    margin: 56px auto;
+    padding: 24px 28px;
+    color: #111827;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
 }
-p1{
-    padding: 10px;
-    margin-bottom: 20px;
-    text-align: center;
-    
 
+.about h1{
+    margin: 0 0 16px;
+    color: inherit;
+}
+
+.about dl{
+    margin: 0;
+}
+
+.about dl div{
+    display: grid;
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(75, 85, 99, 0.25);
+}
+
+.about dl div:last-child{
+    border-bottom: 0;
+}
+
+.about dt{
+    font-weight: 600;
+}
+
+.about dd{
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+body.dark-mode .about{
+    color: #f9fafb;
+    background-color: rgba(17, 24, 39, 0.9);
+    border-color: rgba(156, 163, 175, 0.8);
+}
+
+body.dark-mode .about dl div{
+    border-bottom-color: rgba(156, 163, 175, 0.35);
+}
+
+@media (max-width: 480px){
+    .about{
+        padding: 20px;
+        margin: 32px auto;
+    }
+
+    .about dl div{
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
 }
