@@ -56,11 +56,40 @@ font-family:  sans-serif, Georgia, 'Times New Roman', Times, serif;
 color: #111827;
 }
 
+body.dark-mode{
+    background-image: url("dark.avif");
+    color: #f9fafb;
+}
+
+body.dark-mode #header{
+    background-color: rgba(17, 24, 39, 0.95);
+    border-bottom-color: #9ca3af;
+}
+
+body.dark-mode main{
+    color: #f9fafb;
+    background-color: rgba(17, 24, 39, 0.9);
+    border-color: rgba(156, 163, 175, 0.8);
+}
+
+body.dark-mode h1{
+    color: inherit;
+}
+
+body.dark-mode fieldset{
+    border-color: #9ca3af;
+}
+
 table{
     color: #111827;
     border-collapse: collapse;
     width: 100%;
     background-color: rgba(255, 255, 255, 0.92);
+}
+
+body.dark-mode table{
+    color: #f9fafb;
+    background-color: rgba(17, 24, 39, 0.92);
 }
 
 th, td{
@@ -94,6 +123,17 @@ main{
 #characters:hover{
 background-color: #111827;
 color: white;
+}
+
+body.dark-mode #characters{
+    color: #f9fafb;
+    background-color: rgba(31, 41, 55, 0.95);
+    border-color: #9ca3af;
+}
+
+body.dark-mode #characters:hover{
+    background-color: #f9fafb;
+    color: #111827;
 }
 
 h1{

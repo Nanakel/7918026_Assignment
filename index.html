@@ -90,5 +90,14 @@
       </tr>
     </table>
     </main>
+    <script>
+      const themeToggle = document.getElementById("theme-toggle");
+
+      themeToggle.addEventListener("click", () => {
+        const isDarkMode = document.body.classList.toggle("dark-mode");
+        themeToggle.setAttribute("aria-pressed", String(isDarkMode));
+        themeToggle.textContent = isDarkMode ? "☀ Light" : "☾ Dark";
+      });
+    </script>
   </body>
 </html>
