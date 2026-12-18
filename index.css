@@ -111,7 +111,7 @@ main{
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
 }
 
-#characters{
+.character-link{
     color: #111827;
     background-color: rgba(255, 255, 255, 0.9);
     text-decoration: none;
@@ -122,18 +122,18 @@ main{
     padding: 6px 10px;
 }
 
-#characters:hover{
+.character-link:hover{
 background-color: #111827;
 color: white;
 }
 
-body.dark-mode #characters{
+body.dark-mode .character-link{
     color: #f9fafb;
     background-color: rgba(31, 41, 55, 0.95);
     border-color: #9ca3af;
 }
 
-body.dark-mode #characters:hover{
+body.dark-mode .character-link:hover{
     background-color: #f9fafb;
     color: #111827;
 }
@@ -157,11 +157,60 @@ fieldset{
     gap: 5px;
 }
 .star{
-    width: 300px;
-    height: 300px;
+    width: 260px;
+    height: 260px;
     border-radius: 5px;
- display:flex;
-   
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.character-card{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(75, 85, 99, 0.3);
+}
+
+.character-copy{
+    min-width: 0;
+}
+
+.character-copy h2{
+    margin: 0 0 8px;
+}
+
+.character-copy p{
+    margin: 0 0 12px;
+}
+
+.character-copy dl{
+    margin: 0 0 12px;
+}
+
+.character-copy dl div{
+    display: grid;
+    grid-template-columns: 85px minmax(0, 1fr);
+    gap: 8px;
+    margin: 4px 0;
+}
+
+.character-copy dd{
+    margin: 0;
+}
+
+@media (max-width: 640px){
+    .character-card{
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .star{
+        width: min(260px, 100%);
+        height: auto;
+        aspect-ratio: 1;
+    }
 }
 
 footer{
@@ -232,6 +281,77 @@ body.dark-mode .about dl div{
     }
 
     .about dl div{
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+}
+
+.contact{
+    width: min(460px, calc(100% - 32px));
+    margin: 56px auto;
+}
+
+.contact h1{
+    margin-top: 0;
+}
+
+body.dark-mode .contact h1{
+    color: inherit;
+}
+
+.contact dl{
+    margin: 0;
+}
+
+.contact dl div{
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(75, 85, 99, 0.25);
+}
+
+.contact dl div:last-child{
+    border-bottom: 0;
+}
+
+.contact dt{
+    font-weight: 600;
+}
+
+.contact dd{
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.phone-number{
+    color: #1d4ed8;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.email-link{
+    color: #1d4ed8;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+body.dark-mode .contact dl div{
+    border-bottom-color: rgba(156, 163, 175, 0.35);
+}
+
+body.dark-mode .phone-number,
+body.dark-mode .email-link{
+    color: #93c5fd;
+}
+
+@media (max-width: 480px){
+    .contact{
+        padding: 20px;
+        margin: 32px auto;
+    }
+
+    .contact dl div{
         grid-template-columns: 1fr;
         gap: 4px;
     }
